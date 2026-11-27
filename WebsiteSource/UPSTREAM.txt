@@ -1,0 +1,3 @@
+https://github.com/kmuang/zomi-catholic
+Commit: bbdac8ca1e8d30abe36b5736162ed4459a5289c1
+Native adaptations: bundled fonts, installed state, offline readiness.
